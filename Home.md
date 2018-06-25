@@ -32,4 +32,57 @@ so I am creating a sql table(creating a database , use the same database to crea
 
 
 After creating a sql table we have to export it to the hdfs file system.
+ In the following figure fig1 we have find a command to from mysql to to Hadoop through sqoop.
 
+
+![fig 2](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoop%20import%20i.png)
+
+In the following figure fig2 we can see that mysql table imported to Hadoop file system. In the last two lines we can see that "ImportJobBase: Transferred 42 bytes and retrieved 3 records."
+
+
+![fig 2](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoop%20import%20ii.png)
+
+In the following figure fig3 shows table in Hadoop file system.
+
+
+![fig 3](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoop%20iii.png)
+
+Next, we export a file(table) from HDFS to mysql through sqoop.
+
+Here we created a  another table in mysql and imported to HDFS and  then deleted table from mysql , finally we will export the same table from HDFS to mysql.
+
+we will explore more in following screenshots.
+ In this figure, sql table is created and inserted data which we import to HDFS and after importing we will drop table and again create to load exported data.
+
+![fig 4](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20sql%20i.png)
+
+
+
+In the following figure we will import sql table from HDFS to sql.
+
+![fig 5](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/exporthadoop%20iii.png)
+
+
+![fig 6](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20hadoop%20iv.png)
+
+
+The following figure shows the table in HDFS File system.
+
+
+![fig 7](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20hadoop%20v.png)
+
+
+![fig 8](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20hadoop%20vi.png)
+
+In the following figure we will delete the table from mysql and create a new empty table to export data from HDFS. It is mandatory to have empty table to export from HDFS.
+
+
+![fig 9](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20sql%20ii.png)
+
+In the following table we export from Hadoop to mysql;
+we have commands in figure.
+
+![fig 10](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/exporthaddop12.png)
+
+
+![fig 11](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoopexport13.png)
