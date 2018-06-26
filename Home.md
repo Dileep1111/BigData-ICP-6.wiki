@@ -95,3 +95,40 @@ The following figure represents the exported table in mysql.
 ![fig 12](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/2.png)
 
 By this we completed import and export from Hadoop file system to mysql.
+
+
+**PART 2 : **
+
+In this part we import and export data , to and from, Hive and HDFS.
+
+Data we use in Hive is : 
+
+![fig 1](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/data%201.png) 
+
+we explore further in following screen shots.
+
+In the following figure,
+first created database db1 then used to create a table emp1 in hive, then data is loaded into hive from local file system.
+
+![fig 2](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/hive1.png)
+
+Hive tables are stored in HDFS File system , So it is easy to import data from HDFS to mysql.
+The folder at which it stores in HDFS and data in table is shown in the following figure.
+
+
+![fig 3](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/hive%202.png) 
+
+
+following figure represents the import command to import data from HDFS to mysql.
+
+![fig 4](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/hive%203.png)
+
+![fig 5](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/hive%204.png)
+
+
+The following figure shows the output in mysql,data in table.
+
+https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%202/sql%20part2%201.png
+
+
+Here now we completed sqoop import and export commands used to transfer data from Hive to mysql.
