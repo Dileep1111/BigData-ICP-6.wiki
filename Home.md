@@ -86,3 +86,5 @@ we have commands in figure.
 
 
 ![fig 11](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoopexport13.png)
+
+
