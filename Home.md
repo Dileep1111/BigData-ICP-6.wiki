@@ -52,13 +52,13 @@ Next, we export a file(table) from HDFS to mysql through sqoop.
 Here we created a  another table in mysql and imported to HDFS and  then deleted table from mysql , finally we will export the same table from HDFS to mysql.
 
 we will explore more in following screenshots.
- In this figure, sql table is created and inserted data which we import to HDFS and after importing we will drop table and again create to load exported data.
+ In this figure, mysql-table employee1 is created and inserted data which we import to HDFS.
 
 ![fig 4](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20sql%20i.png)
 
 
 
-In the following figure we will import sql table from HDFS to sql.
+In the following figure we will import mysql-table employee1 from mysql to HDFS.
 
 ![fig 5](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/exporthadoop%20iii.png)
 
@@ -74,12 +74,13 @@ The following figure shows the table in HDFS File system.
 
 ![fig 8](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20hadoop%20vi.png)
 
-In the following figure we will delete the table from mysql and create a new empty table to export data from HDFS. It is mandatory to have empty table to export from HDFS.
+
+Following table shows empty mysql-table employee in which we are going to export our data.It is mandatory to create a  empty table with same columns.
+
+![fig 9](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/1.png)
 
 
-![fig 9](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/export%20sql%20ii.png)
-
-In the following table we export from Hadoop to mysql;
+In the following table we export from Hadoop to mysql table named employee;
 we have commands in figure.
 
 ![fig 10](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/exporthaddop12.png)
@@ -88,3 +89,10 @@ we have commands in figure.
 ![fig 11](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/hadoopexport13.png)
 
 
+
+The following figure represents the exported table in mysql.
+
+
+![fig 12](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part1/2.png)
+
+By this we completed import and export from Hadoop file system to mysql.
