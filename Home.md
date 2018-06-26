@@ -1,7 +1,7 @@
 Welcome to the BigData-ICP-6 wiki!
-************************************** NAME : DILEEP KUMAR DURGAM**************************************
- **************************************Student-ID : 16261222**************************************
- **************************************Class-ID : 3**************************************
+NAME : DILEEP KUMAR DURGAM
+Student-ID : 16261222
+Class-ID : 3
 
 
 Sqoop is a tool designed to transfer a data between Hadoop and relational data base servers.
