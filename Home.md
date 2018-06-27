@@ -132,3 +132,44 @@ https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenS
 
 
 Here now we completed sqoop import and export commands used to transfer data from Hive to mysql.
+
+
+PART 3.
+
+In the following figure Shows table in hive and the data we choose is stocks.
+
+
+
+![HIVE TABLE](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%203/Hive%20Table.png)
+
+
+
+The following figure represents Statistics query.
+
+
+![Statistics](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%203/Statistics.png)
+
+
+
+The following figure represents Identification query.
+
+
+
+
+![Identification](https://raw.githubusercontent.com/Dileep1111/BigData-ICP-6/master/Source/ScreenShots/Part%203/Identification.png)
+
+
+The following figure represents WordCount query.
+
+![wordciunt_query](https://github.com/Dileep1111/BigData-ICP-6/blob/master/Source/ScreenShots/Part%203/WordCountQuery%20fig1.png)
+
+
+
+
+BONUS : 
+
+
+
+![BONUS](figure 4)
+
+
